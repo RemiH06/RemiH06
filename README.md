@@ -29,22 +29,21 @@
     </td>
   </tr>
   <tr>
-    <!-- En línea, con el globo flotando a la derecha -->
+    <!-- En línea -->
     <td valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-dark.svg"><img align="right" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-light.svg" width="96" alt="Globo de alambre inclinado que gira despacio"></picture>
-      <h3>🌐 Live:</h3>
+      <h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-light.svg" width="22" alt="Planeta azul y verde que gira despacio"></picture> Live:</h3>
       <ul>
-        <li><a href="https://remlam.dev">remlam.dev</a></li>
-        <li><a href="https://remih06.github.io/Portfolio/sw">Lambda's Vault</a></li>
-        <li><a href="https://mapo.remlam.dev">Mapo</a></li>
-        <li><a href="https://linneo.remlam.dev">LinNeo</a></li>
-        <li><a href="https://proun.remlam.dev/docs/">Proun</a></li>
+        <li><a href="https://mapo.remlam.dev">Mapo</a>: Mexican open data for decisions</li>
+        <li><a href="https://linneo.remlam.dev">LinNeo</a>: biodiversity graph</li>
+        <li><a href="https://proun.remlam.dev/docs/">Proun</a>: constructivist photomontages</li>
+        <li><a href="https://tabularium.remlam.dev">Tabularium</a>: Mexican law, versioned (private beta)</li>
       </ul>
     </td>
     <!-- Contact -->
     <td valign="top">
       <h3>📫 Reach me:</h3>
-      <a href="https://remih06.github.io/Portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000.svg?logo=githubpages&logoColor=white" alt="Portfolio Badge"/></a><br>
+      <a href="https://remlam.dev">remlam.dev</a><br>
+      <a href="https://remih06.github.io/Portfolio/">Lambda's Vault</a><br><br>
       <a href="https://www.linkedin.com/in/lambda-heredia" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg" alt="LinkedIn Badge"/></a><br>
       <a href="https://discord.com/users/hextraordinary_" target="_blank"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white" alt="Discord Badge"/></a>
     </td>
