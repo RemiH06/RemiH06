@@ -6,7 +6,7 @@
     <td valign="top">
       <h3>🔭 What I'm working on:</h3>
       <ul>
-        <li>Currently working as Data Scientist at <strong>NetZero</strong></li>
+        <li>Currently working as Data Engineer at <strong>NetZero</strong></li>
         <li>Building <strong>Bakery</strong>, my self-hosted homelab</li>
         <li>Developing <strong>Mapo</strong></li>
         <li>Developing <strong>Crisantemo</strong></li>
@@ -17,15 +17,15 @@
       <h3>🌱 What I'm learning:</h3>
       <ul>
         <li>Energy-aware model selection</li>
-        <li>Chinese</li>
+        <li>Rust</li>
         <li>Japanese</li>
       </ul>
     </td>
     <!-- Widgets -->
     <td rowspan="2" valign="top">
       <h3>🧮 Recent projects:</h3>
-      <a href="https://github.com/RemiH06/RemsGlyphToys"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-RemsGlyphToys-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-RemsGlyphToys-light.svg" width="400" alt="Rem's Glyph Toys: Glyph Toys para la matriz de LEDs del Nothing Phone (3) (concluido)"></picture></a><br>
-      <a href="https://github.com/RemiH06/RSNA-Knee-Abnormality-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-RSNA-Knee-Abnormality-Detection-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-RSNA-Knee-Abnormality-Detection-light.svg" width="400" alt="Knee Abnormality Detection: 12 hallazgos por resonancia de rodilla en Kaggle (concluido)"></picture></a>
+      <a href="https://github.com/RemiH06/mapoDoufu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-mapoDoufu-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-mapoDoufu-light.svg" width="400" alt="Mapo: sistema de apoyo a decisiones con datos abiertos de México (activo)"></picture></a><br>
+      <a href="https://github.com/RemiH06/Wicker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-Wicker-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-Wicker-light.svg" width="400" alt="Wicker: API compatible con OpenAI para mis modelos locales (activo)"></picture></a>
     </td>
   </tr>
   <tr>
@@ -44,16 +44,23 @@
         </a>
       </p>
     </td>
-    <!-- Glyph -->
-    <td valign="middle" align="center">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/matrix-fluid-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/matrix-fluid-light.svg" width="180" alt="Matriz Glyph de 489 LEDs: manchas de luz que derivan lentamente"></picture>
+    <!-- En línea -->
+    <td valign="top">
+      <h3>🌐 Live:</h3>
+      <ul>
+        <li><a href="https://remlam.dev">remlam.dev</a>: who I am</li>
+        <li><a href="https://remih06.github.io/Portfolio/sw">Lambda's Vault</a>: every project</li>
+        <li><a href="https://mapo.remlam.dev">mapo.remlam.dev</a>: Mexican open data for decisions</li>
+        <li><a href="https://linneo.remlam.dev">linneo.remlam.dev</a>: biodiversity graph</li>
+        <li><a href="https://proun.remlam.dev/docs/">proun.remlam.dev</a>: constructivist photomontages</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <!-- Colofón -->
     <td valign="top" colspan="3">
       <h3>🧰 Colophon</h3>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-languages-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-languages-light.svg" width="390" alt="Languages: Python, Kotlin, Elixir, JavaScript, TypeScript, R, SQL, CQL (Cypher), HTML, CSS"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-languages-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-languages-light.svg" width="390" alt="Languages: Python, Kotlin, Elixir, JavaScript, TypeScript, Rust, R, SQL, CQL (Cypher), HTML, CSS"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-databases-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-databases-light.svg" width="390" alt="Databases: PostgreSQL, PostGIS, MySQL, SQLite, Neo4j, Snowflake, SQLAlchemy"></picture>
 <br>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-data-viz-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-data-viz-light.svg" width="390" alt="Data &amp; Viz: pandas, NumPy, SciPy, statsmodels, tidyverse, NetworkX, Matplotlib, seaborn, Plotly, Streamlit"></picture>
@@ -62,7 +69,7 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-web-apps-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-web-apps-light.svg" width="390" alt="Web &amp; Apps: React, Next.js, Vite, Node.js, FastAPI, Pydantic, Phoenix LiveView, Tailwind, D3, Three.js, Leaflet, Jetpack Compose, Selenium, Playwright"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-pipelines-mlops-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-pipelines-mlops-light.svg" width="390" alt="Pipelines &amp; MLOps: Kafka, Airflow, Prefect, MLflow, Optuna, Docker, GitHub Actions"></picture>
 <br>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-tools-environments-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-tools-environments-light.svg" width="390" alt="Tools &amp; Environments: Git, VS Code, Claude Code, Android Studio, Jupyter, Quarto, pytest, Obsidian, Debian (WSL), Jira"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-tools-environments-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-tools-environments-light.svg" width="390" alt="Tools &amp; Environments: Git, VS Code, Claude Code, Android Studio, Jupyter, Quarto, pytest, Obsidian, Debian (WSL), Cloudflare, Jira"></picture>
     </td>
   </tr>
 </table>
