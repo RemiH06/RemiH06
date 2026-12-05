@@ -32,6 +32,7 @@ jobs:
           colofon: true
           names: false
           globe: true
+          emblems: telescope,sprout,abacus,mailbox,toolbox
           out: widgets
           base: https://raw.githubusercontent.com/${{ github.repository }}/widgets
 

@@ -4,7 +4,7 @@
   <tr>
     <!-- Workin -->
     <td valign="top">
-      <h2>🔭 What I'm working on:</h2>
+      <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-telescope-dark.svg"><img align="absmiddle" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-telescope-light.svg" width="40" alt="Telescopio"></picture> What I'm working on:</h2>
       <ul>
         <li>Currently working as Data Engineer at <strong>NetZero</strong></li>
         <li>Building <strong>Bakery</strong>, my self-hosted homelab</li>
@@ -14,7 +14,7 @@
     </td>
     <!-- Learnin -->
     <td valign="top">
-      <h2>🌱 What I'm learning:</h2>
+      <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-sprout-dark.svg"><img align="absmiddle" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-sprout-light.svg" width="40" alt="Brote"></picture> What I'm learning:</h2>
       <ul>
         <li>Energy-aware model selection</li>
         <li>Rust</li>
@@ -23,7 +23,7 @@
     </td>
     <!-- Widgets -->
     <td rowspan="2" valign="top">
-      <h2>🧮 Recent projects:</h2>
+      <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-abacus-dark.svg"><img align="absmiddle" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-abacus-light.svg" width="40" alt="Ábaco"></picture> Recent projects:</h2>
       <a href="https://github.com/RemiH06/mapoDoufu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-mapoDoufu-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-mapoDoufu-light.svg" width="400" alt="Mapo: sistema de apoyo a decisiones con datos abiertos de México (activo)"></picture></a><br>
       <a href="https://github.com/RemiH06/Wicker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-Wicker-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/card-Wicker-light.svg" width="400" alt="Wicker: API compatible con OpenAI para mis modelos locales (activo)"></picture></a>
     </td>
@@ -31,7 +31,7 @@
   <tr>
     <!-- En línea -->
     <td valign="top">
-      <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-light.svg" width="40" alt="Planeta azul y verde que gira despacio"></picture> Live:</h2>
+      <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-dark.svg"><img align="absmiddle" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/globe-light.svg" width="40" alt="Planeta azul y verde que gira despacio"></picture> Live:</h2>
       <ul>
         <li><a href="https://mapo.remlam.dev">Mapo</a>: Mexican open data for decisions</li>
         <li><a href="https://linneo.remlam.dev">LinNeo</a>: biodiversity graph</li>
@@ -41,7 +41,7 @@
     </td>
     <!-- Contact -->
     <td valign="top">
-      <h2>📫 Reach me:</h2>
+      <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-mailbox-dark.svg"><img align="absmiddle" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-mailbox-light.svg" width="40" alt="Buzón"></picture> Reach me:</h2>
       <a href="https://remlam.dev">remlam.dev</a><br>
       <a href="https://remih06.github.io/Portfolio/">Lambda's Vault</a><br><br>
       <a href="https://www.linkedin.com/in/lambda-heredia" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg" alt="LinkedIn Badge"/></a><br>
@@ -51,7 +51,7 @@
   <tr>
     <!-- Colofón -->
     <td valign="top" colspan="3">
-      <h2>🧰 Colophon</h2>
+      <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-toolbox-dark.svg"><img align="absmiddle" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-toolbox-light.svg" width="40" alt="Caja de herramientas"></picture> Colophon</h2>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-languages-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-languages-light.svg" width="390" alt="Languages: Python, Kotlin, Elixir, JavaScript, TypeScript, Rust, R, SQL, CQL (Cypher), HTML, CSS"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-databases-dark.svg"><img src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/colofon-databases-light.svg" width="390" alt="Databases: PostgreSQL, PostGIS, MySQL, SQLite, Neo4j, Snowflake, SQLAlchemy"></picture>
 <br>
