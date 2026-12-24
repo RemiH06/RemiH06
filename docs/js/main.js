@@ -17,7 +17,7 @@ const REDES = [
   { label: "Instagram", href: "https://www.instagram.com/remi_heredia/" },
   { label: "remi.hexagon@gmail.com", href: "mailto:remi.hexagon@gmail.com" },
 ];
-const SW_JSON = "https://remih06.github.io/Portfolio/json/sw.json";
+const SW_JSON = "https://docs.remlam.dev/Portfolio/json/sw.json";
 
 let lang = "es", garden = null, sky = null, swData = null;
 

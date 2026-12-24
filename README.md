@@ -43,7 +43,7 @@
     <td valign="top">
       <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-mailbox-dark.svg"><img align="absmiddle" src="https://raw.githubusercontent.com/RemiH06/RemiH06/widgets/emblem-mailbox-light.svg" width="40" alt="Buzón"></picture> Reach me:</h2>
       <a href="https://remlam.dev">remlam.dev</a><br>
-      <a href="https://remih06.github.io/Portfolio/">Lambda's Vault</a><br><br>
+      <a href="https://docs.remlam.dev/Portfolio/">Lambda's Vault</a><br><br>
       <a href="https://www.linkedin.com/in/lambda-heredia" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg" alt="LinkedIn Badge"/></a><br>
       <a href="https://discord.com/users/hextraordinary_" target="_blank"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white" alt="Discord Badge"/></a>
     </td>
