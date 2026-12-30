@@ -25,7 +25,8 @@ jobs:
       - uses: RemiH06/ReadMyWidgets@main
         with:
           repos: |
-            RemiH06/mapoDoufu:activo
+            RemiH06/Zootropo:activo
+            RemiH06/Grapheme:concluido
             RemiH06/Wicker:activo
           layout: card
           stack: stack.json
